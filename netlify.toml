@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/article/*"
+  to = "/article.html"
+  status = 200
+
